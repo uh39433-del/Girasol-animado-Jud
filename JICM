@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girasol Animado</title>
+    
+    <!-- Fuente elegante -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Botón para cambiar a modo noche -->
+    <button id="night-mode-toggle">Modo Noche 🌙</button>
+
+    <!-- Contenedor de estrellas -->
+    <div id="stars"></div>
+
+    <!-- 🌻 Girasol -->
+    <div class="sunflower-container">
+        <div class="head">
+            <!-- Pétalos (se generan en JS) -->
+            <div class="petals"></div>
+            
+            <!-- Centro con partículas -->
+            <div class="center">
+                <canvas id="particle-canvas"></canvas>
+            </div>
+        </div>
+        
+        <!-- Tallo y hojas -->
+        <div class="stem"></div>
+        <div class="leaf leaf-1"></div>
+        <div class="leaf leaf-2"></div>
+    </div>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+</body>
+</html>
